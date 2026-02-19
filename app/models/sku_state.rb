@@ -1,0 +1,2 @@
+class SkuState < ApplicationRecord
+end
